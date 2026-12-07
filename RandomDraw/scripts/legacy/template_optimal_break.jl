@@ -1,3 +1,15 @@
+# LEGACY SCRIPT, kept for the record and not maintained.
+#
+# Integer program that was used to look for the schedule template of the paper for
+# the UEFA Champions League (data/templates/ucl_paper_template.toml).
+#
+# Known issues, left untouched:
+# - it needs Gurobi, Cbc, CSV and DataFrames, which are not dependencies of the package;
+# - as committed, the "alternance parfaite" block applies to all 36 teams, although its
+#   comment excludes A1, B1, C1 and D1. Perfect home/away alternation for every team is
+#   impossible with nine teams per pot (Proposition on breaks in the paper), so the model
+#   as written is infeasible: the version that produced the template must have differed.
+
 using JuMP, Gurobi, Cbc
 
 # Création du modèle avec le solveur Cbc

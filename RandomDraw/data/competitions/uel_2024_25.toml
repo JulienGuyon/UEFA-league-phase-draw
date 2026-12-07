@@ -1,0 +1,63 @@
+key = "uel_2024_25"
+name = "UEFA Europa League 2024-25"
+
+# Ratings at the time of the official draw: `elo` is the Elo rating of the club,
+# `uefa` its UEFA club coefficient.
+
+[rules]
+opponents_per_pot = 2
+home_away = "per_pot"   # one home and one away opponent per pot
+forbid_same_association = true
+max_opponents_per_association = 2
+
+[[pots]]   # Pot 1
+teams = [
+    { name = "Roma",         association = "Italy",          elo = 1812, uefa = 101 },
+    { name = "Man Utd",      association = "England",        elo = 1779, uefa = 92 },
+    { name = "Porto",        association = "Portugal",       elo = 1778, uefa = 77 },
+    { name = "Ajax",         association = "Netherlands",    elo = 1619, uefa = 67 },
+    { name = "Rangers",      association = "Scotland",       elo = 1618, uefa = 63 },
+    { name = "Frankfurt",    association = "Germany",        elo = 1697, uefa = 60 },
+    { name = "Lazio",        association = "Italy",          elo = 1785, uefa = 54 },
+    { name = "Tottenham",    association = "England",        elo = 1791, uefa = 54 },
+    { name = "Slavia Praha", association = "Czech Republic", elo = 1702, uefa = 53 },
+]
+
+[[pots]]   # Pot 2
+teams = [
+    { name = "Real Sociedad", association = "Spain",       elo = 1767, uefa = 51 },
+    { name = "Olympiacos",    association = "Greece",      elo = 1639, uefa = 50 },
+    { name = "AZ Alkmaar",    association = "Netherlands", elo = 1591, uefa = 50 },
+    { name = "Braga",         association = "Portugal",    elo = 1636, uefa = 49 },
+    { name = "Lyon",          association = "France",      elo = 1713, uefa = 44 },
+    { name = "PAOK",          association = "Greece",      elo = 1639, uefa = 37 },
+    { name = "Fenerbahçe",    association = "Turkey",      elo = 1714, uefa = 36 },
+    { name = "M. Tel-Aviv",   association = "Israel",      elo = 1614, uefa = 35.5 },
+    { name = "Ferencvaros",   association = "Hungary",     elo = 1479, uefa = 35 },
+]
+
+[[pots]]   # Pot 3
+teams = [
+    { name = "Qarabag",        association = "Azerbaijan",     elo = 1597, uefa = 33 },
+    { name = "Galatasaray",    association = "Turkey",         elo = 1721, uefa = 31.5 },
+    { name = "Viktoria Plzen", association = "Czech Republic", elo = 1572, uefa = 28 },
+    { name = "Bodo/Glimt",     association = "Norway",         elo = 1598, uefa = 28 },
+    { name = "Union SG",       association = "Belgium",        elo = 1701, uefa = 27 },
+    { name = "Dynamo Kyiv",    association = "Ukraine",        elo = 1517, uefa = 26.5 },
+    { name = "Ludogorets",     association = "Bulgaria",       elo = 1512, uefa = 26 },
+    { name = "Midtjylland",    association = "Denmark",        elo = 1624, uefa = 25.5 },
+    { name = "Malmo",          association = "Sweden",         elo = 1493, uefa = 18.5 },
+]
+
+[[pots]]   # Pot 4
+teams = [
+    { name = "Athletic Club", association = "Spain",       elo = 1764, uefa = 17.897 },
+    { name = "Hoffenheim",    association = "Germany",     elo = 1683, uefa = 17.324 },
+    { name = "Nice",          association = "France",      elo = 1703, uefa = 17 },
+    { name = "Anderlecht",    association = "Belgium",     elo = 1640, uefa = 14.5 },
+    { name = "Twente",        association = "Netherlands", elo = 1627, uefa = 12.650 },
+    { name = "Besiktas",      association = "Turkey",      elo = 1484, uefa = 12 },
+    { name = "FCSB",          association = "Romania",     elo = 1434, uefa = 10.5 },
+    { name = "RFS",           association = "Latvia",      elo = 1225, uefa = 8 },
+    { name = "Elfsborg",      association = "Sweden",      elo = 1403, uefa = 4.3 },
+]

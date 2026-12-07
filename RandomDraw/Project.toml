@@ -1,10 +1,26 @@
+name = "LeaguePhaseDraw"
+uuid = "fa44d6f8-693c-42c7-a18d-b83c2ce2196e"
+authors = ["Adle Ben Salem", "Thomas Buchholtzer", "Julien Guyon", "Mathieu Tanré"]
+version = "0.2.0"
+
 [deps]
-CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
-DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Combinatorics = "861a8166-3701-5b0c-9a16-15d98fcdc6aa"
 Gurobi = "2e9cd046-0924-5485-92f1-d5272153d98b"
+HiGHS = "87dc4568-4c63-4d18-b0c0-bb2238e4078b"
 JuMP = "4076af6c-e467-56ae-b986-b466b2749572"
-Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
 Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
 
 [compat]
-julia = "1.10.0"
+Combinatorics = "1"
+Gurobi = "1"
+HiGHS = "1"
+JuMP = "1"
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

@@ -1,0 +1,63 @@
+key = "ucl_2024_25"
+name = "UEFA Champions League 2024-25"
+
+# Ratings at the time of the official draw: `elo` is the Elo rating of the club,
+# `uefa` its UEFA club coefficient.
+
+[rules]
+opponents_per_pot = 2
+home_away = "per_pot"   # one home and one away opponent per pot
+forbid_same_association = true
+max_opponents_per_association = 2
+
+[[pots]]   # Pot 1
+teams = [
+    { name = "Real",      association = "Spain",   elo = 1985, uefa = 136 },
+    { name = "ManCity",   association = "England", elo = 2057, uefa = 148 },
+    { name = "Bayern",    association = "Germany", elo = 1904, uefa = 144 },
+    { name = "PSG",       association = "France",  elo = 1893, uefa = 116 },
+    { name = "Liverpool", association = "England", elo = 1908, uefa = 114 },
+    { name = "Inter",     association = "Italy",   elo = 1960, uefa = 101 },
+    { name = "Dortmund",  association = "Germany", elo = 1874, uefa = 97 },
+    { name = "Leipzig",   association = "Germany", elo = 1849, uefa = 97 },
+    { name = "Barcelona", association = "Spain",   elo = 1894, uefa = 91 },
+]
+
+[[pots]]   # Pot 2
+teams = [
+    { name = "Leverkusen", association = "Germany",  elo = 1929, uefa = 90 },
+    { name = "Atlético",   association = "Spain",    elo = 1830, uefa = 89 },
+    { name = "Atalanta",   association = "Italy",    elo = 1879, uefa = 81 },
+    { name = "Juventus",   association = "Italy",    elo = 1839, uefa = 80 },
+    { name = "Benfica",    association = "Portugal", elo = 1824, uefa = 79 },
+    { name = "Arsenal",    association = "England",  elo = 1957, uefa = 72 },
+    { name = "Brugge",     association = "Belgium",  elo = 1703, uefa = 64 },
+    { name = "Shakhtar",   association = "Ukraine",  elo = 1573, uefa = 63 },
+    { name = "Milan",      association = "Italy",    elo = 1821, uefa = 59 },
+]
+
+[[pots]]   # Pot 3
+teams = [
+    { name = "Feyenoord", association = "Netherlands", elo = 1747, uefa = 57 },
+    { name = "Sporting",  association = "Portugal",    elo = 1824, uefa = 54.5 },
+    { name = "Eindhoven", association = "Netherlands", elo = 1794, uefa = 54 },
+    { name = "Dinamo",    association = "Croatia",     elo = 1584, uefa = 50 },
+    { name = "Salzburg",  association = "Austria",     elo = 1693, uefa = 50 },
+    { name = "Lille",     association = "France",      elo = 1785, uefa = 47 },
+    { name = "Crvena",    association = "Serbia",      elo = 1734, uefa = 40 },
+    { name = "YB",        association = "Switzerland", elo = 1566, uefa = 34.5 },
+    { name = "Celtic",    association = "Scotland",    elo = 1646, uefa = 32 },
+]
+
+[[pots]]   # Pot 4
+teams = [
+    { name = "Bratislava",  association = "Slovakia",       elo = 1703, uefa = 30.5 },
+    { name = "Monaco",      association = "France",         elo = 1780, uefa = 24 },
+    { name = "Sparta",      association = "Czech Republic", elo = 1716, uefa = 22.5 },
+    { name = "Aston Villa", association = "England",        elo = 1772, uefa = 20.86 },
+    { name = "Bologna",     association = "Italy",          elo = 1777, uefa = 18.056 },
+    { name = "Girona",      association = "Spain",          elo = 1791, uefa = 17.897 },
+    { name = "Stuttgart",   association = "Germany",        elo = 1795, uefa = 17.324 },
+    { name = "Sturm Graz",  association = "Austria",        elo = 1610, uefa = 14.500 },
+    { name = "Brest",       association = "France",         elo = 1685, uefa = 13.366 },
+]
